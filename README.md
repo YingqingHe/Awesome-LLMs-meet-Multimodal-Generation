@@ -1321,6 +1321,11 @@ with Large-Scale Video Transcriptions** (19 Nov 2021)<details><summary>[CVPR 202
 ## 3D Generation
 
 ### 🔅 LLM-based
++ **GALA: Geometry-Aware Language Model for Controllable Object Arrangement** (20 Oct 2026)<details><summary>[SIGGRAPH Asia 2026] Chucheng Xiang, Runze Wang, Zhi Deng, et al. </summary>Chucheng Xiang, Runze Wang, Zhi Deng, Ruchao Bao, Yuanwei Zhang, Yuxuan Xie, Hanliu Wang, Liangzhen Fei, Wenzheng Wu, Cheng Wan, Peifeng Li, Zhongyuan Liu, Ligang Liu</details>
+[![Paper](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2610.28280)
+[![Project](https://img.shields.io/badge/Project-Page-blue.svg)](https://xccelephant.github.io/paper/gala/)
+[![Code](https://img.shields.io/github/stars/xccElephant/GALA.svg?style=social&label=Star)](https://github.com/xccElephant/GALA)
+
 + **SceneCraft: An LLM Agent for Synthesizing 3D Scene as Blender Code** (2 Mar 2024)<details><summary>Ziniu Hu, Ahmet Iscen, Aashi Jain, et al. </summary>Ziniu Hu, Ahmet Iscen, Aashi Jain, Thomas Kipf, Yisong Yue, David A. Ross, Cordelia Schmid, Alireza Fathi</details>
 [![Paper](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2403.01248v1)
 
