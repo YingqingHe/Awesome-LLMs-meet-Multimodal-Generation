@@ -2433,6 +2433,10 @@ Yanwei Li, Chengyao Wang, Jiaya Jia\
 
 
 
++ **Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model**  (23 Oct 2026)<details><summary>Khai Loong Aw, Klemen Kotar, Baihan Zhang, et al.</summary>Khai Loong Aw, Klemen Kotar, Baihan Zhang, Yifan Liu, Lilian Chen, Atlas Kazemian, Rahul Venkatesh, Daniel Yamins</details>
+[![Paper](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2610.32177)
+[![Code](https://img.shields.io/github/stars/neuroailab/psi-0.6.svg?style=social&label=Star)](https://github.com/neuroailab/psi-0.6)
+
 + **StoryTeller: Improving Long Video Description through Global Audio-Visual Character Identification**  (11 Nov 2024)<details><summary>Yichen He, Yuan Lin, Jianchao Wu, et al.</summary>Yichen He, Yuan Lin, Jianchao Wu, Hanchong Zhang, Yuchen Zhang, Ruicheng Le</details>
 [![Paper](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2411.07076)
 [![Code](https://img.shields.io/github/stars/hyc2026/StoryTeller.svg?style=social&label=Star)](https://github.com/hyc2026/StoryTeller)
